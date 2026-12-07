@@ -2,7 +2,7 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Random;
 
-public class Main {
+public class BlockSort {
 
     // блочная (корзинная) сортировка для чисел из [0, 1)
     static void bucketSort(double[] arr) {
