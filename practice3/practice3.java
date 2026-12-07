@@ -126,7 +126,7 @@ public class practice3{
         long sum = 0;
         long start = System.nanoTime();
         for (int i = 0; i < OPS_FAST; i++) {
-            sum += Algorithms.getElement(array, indexes[i]);
+            sum += p3_algorithms.getElement(array, indexes[i]);
         }
         long end = System.nanoTime();
 
@@ -159,7 +159,7 @@ public class practice3{
         long sum = 0;
         long start = System.nanoTime();
         for (int i = 0; i < OPS_FAST; i++) {
-            sum += Algorithms.binarySearch(array, targets[i]);
+            sum += p3_algorithms.binarySearch(array, targets[i]);
         }
         long end = System.nanoTime();
 
@@ -191,7 +191,7 @@ public class practice3{
         long sum = 0;
         long start = System.nanoTime();
         for (int i = 0; i < OPS_LINEAR; i++) {
-            sum += Algorithms.linearSearch(array, targets[i]);
+            sum += p3_algorithms.linearSearch(array, targets[i]);
         }
         long end = System.nanoTime();
 
@@ -221,7 +221,7 @@ public class practice3{
         long sum = 0;
         long start = System.nanoTime();
         for (int i = 0; i < OPS_LINEAR; i++) {
-            sum += Algorithms.countGreater(array, targets[i]);
+            sum += p3_algorithms.countGreater(array, targets[i]);
         }
         long end = System.nanoTime();
 
@@ -259,7 +259,7 @@ public class practice3{
         long start = System.nanoTime();
         for (int k = 0; k < OPS_LINEAR; k++) {
             // берём массивы по кругу
-            if (Algorithms.isSorted(arrays[k % pool])) {
+            if (p3_algorithms.isSorted(arrays[k % pool])) {
                 sum++;
             }
         }
