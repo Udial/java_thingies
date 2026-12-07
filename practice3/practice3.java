@@ -39,7 +39,7 @@ public class practice3{
         new File("results").mkdirs();
 
         // Задание 1. O(1)
-        measure("task1_access", "Задание 1. Доступ по индексу", Main::accessByIndex);
+        measure("task1_access", "Задание 1. Доступ по индексу", practice3::accessByIndex);
 
         // Задание 2. O(log N)
         measure("task2_first", "Задание 2. Бинарный поиск: первый элемент", n -> binarySearchExp(n, 0));
